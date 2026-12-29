@@ -737,7 +737,7 @@
       }
 
       .hero-tagline {
-        max-width: 260px;
+        max-width: 340px;
       }
 
       .hero-portrait-wrap {
@@ -1509,8 +1509,8 @@
 
         <div class="hero-bottom">
           <div class="fade-in" style="--fade-y: 20px;" data-delay="350">
-            <p class="hero-tagline">Website, Web Application &amp; <br> Digital Marketing Solutions built to grow your
-              brand</p>
+            <p class="hero-tagline">Website, Web Application <br> Digital Marketing Solutions built to grow your
+              business</p>
           </div>
           <div class="fade-in" style="--fade-y: 20px;" data-delay="500">
             <a href="#contact" class="contact-btn">Contact Me</a>
@@ -1822,6 +1822,19 @@
           col2: 'assets/projects/best-wishes-bakers-main.webp',
         },
       },
+      {
+        number: '07',
+        category: 'School Management Software (Web App)',
+        name: 'School ERP Portal',
+        href: 'https://school-management-system-beryl-xi.vercel.app/',
+        images: {
+          col1: [
+            'assets/projects/school-management-preview1.png',
+            'assets/projects/school-management-preview2.png',
+          ],
+          col2: 'assets/projects/school-management-main.png',
+        },
+      },
     ];
 
     const ABOUT_TEXT = "I help businesses grow online with custom website design, web and mobile app development, Google & Facebook Ads, YouTube channel management, SEO content writing, and product catalogue design. From strategy to launch, let\u2019s build digital solutions that turn visitors into loyal customers.";
@@ -1889,7 +1902,7 @@
       const container = document.createElement('div');
       container.className = 'project-card-container';
       container.innerHTML = `
-        <div class="project-card" style="top: ${index * 18}px;" data-project-index="${index}">
+        <div class="project-card" style="top: ${index * 15}px;" data-project-index="${index}">
           <div class="project-card-header">
             <div class="project-card-meta">
               <span class="project-card-number">${project.number}</span>

@@ -1,0 +1,2153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit — Website Design, Web &amp; Mobile Apps, Digital Marketing &amp; SEO Services</title>
+  <meta name="description"
+    content="Complete digital solutions by Sumit: custom website design, web application and mobile app development, Google &amp; Facebook Ads digital marketing, YouTube channel management, SEO content writing, and product catalogue design." />
+  <meta name="keywords"
+    content="website design, web application development, mobile app development, digital marketing, Google Ads, Facebook Ads, Meta Ads, YouTube channel management, SEO content writing, product catalogue design, branding, digital solutions" />
+  <meta property="og:title" content="Sumit — Website Design, App Development &amp; Digital Marketing" />
+  <meta property="og:description"
+    content="Grow your business with custom websites, web &amp; mobile apps, Google &amp; Facebook Ads, YouTube channel management, SEO content writing, and product catalogue design." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sumit — Website Design, App Development &amp; Digital Marketing" />
+  <meta name="twitter:description"
+    content="Custom website design, web &amp; mobile app development, digital marketing (Google &amp; Facebook Ads), YouTube channel management, SEO content writing, and product catalogue design." />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Sumit",
+      "telephone": "+91-9832017554",
+      "serviceType": [
+        "Website Design & Development",
+        "Web Application Development",
+        "Mobile Application Development",
+        "Digital Marketing (Google & Facebook Ads)",
+        "YouTube Channel Management",
+        "SEO Content Writing",
+        "Product Catalogue Design"
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      background-color: #0C0C0C;
+      font-family: 'Kanit', sans-serif;
+    }
+
+    html {
+      overflow-x: clip;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Gradient text utility */
+    .hero-heading {
+      background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* FadeIn animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(var(--fade-y, 30px)) translateX(var(--fade-x, 0px));
+      transition: opacity 0.7s cubic-bezier(0.25, 0.1, 0.25, 1), transform 0.7s cubic-bezier(0.25, 0.1, 0.25, 1);
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0) translateX(0);
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow-x: clip;
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 0 10px;
+      position: relative;
+      z-index: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 24px 0;
+    }
+
+    .navbar a {
+      color: #D7E2EA;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transition: opacity 0.2s;
+    }
+
+    .navbar a:hover {
+      opacity: 0.7;
+    }
+
+    /* Hero heading */
+    .hero-title-wrap {
+      margin-top: 24px;
+      overflow: hidden;
+    }
+
+    .hero-title {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      width: 100%;
+      font-size: 14vw;
+    }
+
+    /* Hero bottom */
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 28px;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .hero-tagline {
+      color: #D7E2EA;
+      font-weight: 300;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      line-height: 1.4;
+      max-width: 160px;
+      font-size: clamp(0.75rem, 1.4vw, 1.5rem);
+    }
+
+    /* Contact Button */
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      padding: 12px 32px;
+      color: white;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 0.75rem;
+      white-space: nowrap;
+      background: linear-gradient(123deg, #18011F 7%, #B600A8 37%, #7621B0 72%, #BE4C00 100%);
+      box-shadow: 0px 4px 4px rgba(181, 1, 167, 0.25), 4px 4px 12px #7721B1 inset;
+      outline: 2px solid #E3E3E3;
+      outline-offset: -3px;
+      transition: opacity 0.2s;
+    }
+
+    .contact-btn:hover {
+      opacity: 0.9;
+    }
+
+    .contact-btn:active {
+      opacity: 0.75;
+    }
+
+    /* Hero portrait with magnet */
+    .hero-portrait-wrap {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      width: 280px;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .hero-portrait-inner {
+      transition: transform 0.6s ease-in-out;
+      will-change: transform;
+    }
+
+    .hero-portrait-inner img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* ===== MARQUEE SECTION ===== */
+    .marquee-section {
+      width: 100%;
+      overflow: hidden;
+      padding-top: 96px;
+      padding-bottom: 40px;
+      background-color: #0C0C0C;
+    }
+
+    .marquee-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .marquee-row {
+      display: flex;
+      gap: 12px;
+      will-change: transform;
+      overflow: visible;
+    }
+
+    .marquee-tile {
+      flex-shrink: 0;
+      width: 420px;
+      height: 270px;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .marquee-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    .about-section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 20px;
+      position: relative;
+    }
+
+    .about-decor {
+      position: absolute;
+      z-index: 0;
+    }
+
+    .about-decor img {
+      width: 100%;
+      height: auto;
+    }
+
+    .about-decor.top-left {
+      top: 4%;
+      left: 1%;
+      width: 120px;
+    }
+
+    .about-decor.bottom-left {
+      bottom: 8%;
+      left: 3%;
+      width: 100px;
+    }
+
+    .about-decor.top-right {
+      top: 4%;
+      right: 1%;
+      width: 120px;
+    }
+
+    .about-decor.bottom-right {
+      bottom: 8%;
+      right: 3%;
+      width: 130px;
+    }
+
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 64px;
+      max-width: 896px;
+      width: 100%;
+      position: relative;
+      z-index: 10;
+    }
+
+    .about-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .about-heading {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      text-align: center;
+      width: 100%;
+      font-size: clamp(3rem, 12vw, 160px);
+    }
+
+    .about-text {
+      color: #D7E2EA;
+      font-weight: 500;
+      text-align: center;
+      line-height: 1.7;
+      max-width: 560px;
+      font-size: clamp(1rem, 2vw, 1.35rem);
+    }
+
+    .about-text .char {
+      position: relative;
+      display: inline-block;
+    }
+
+    .about-text .char-placeholder {
+      visibility: hidden;
+      font-weight: 500;
+    }
+
+    .about-text .char-visible {
+      position: absolute;
+      inset: 0;
+      font-weight: 500;
+      color: #D7E2EA;
+      opacity: 0.2;
+      transition: opacity 0.1s;
+    }
+
+    /* ===== SERVICES SECTION ===== */
+    .services-section {
+      display: flex;
+      flex-direction: column;
+      padding: 80px 20px;
+      border-radius: 40px 40px 0 0;
+      background-color: #FFFFFF;
+    }
+
+    .services-heading {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      text-align: center;
+      width: 100%;
+      margin-bottom: 64px;
+      font-size: clamp(3rem, 12vw, 160px);
+      color: #0C0C0C;
+    }
+
+    .services-list {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      align-items: center;
+    }
+
+    .service-item-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 1024px;
+    }
+
+    .service-divider {
+      width: 100%;
+      border-top: 1px solid rgba(12, 12, 12, 0.15);
+    }
+
+    .service-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      padding: 32px 0;
+      width: 100%;
+    }
+
+    .service-number {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.85;
+      flex-shrink: 0;
+      font-size: clamp(3rem, 10vw, 140px);
+      color: #0C0C0C;
+    }
+
+    .service-info {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .service-name {
+      font-weight: 500;
+      text-transform: uppercase;
+      font-size: clamp(1rem, 2.2vw, 2.1rem);
+      color: #0C0C0C;
+    }
+
+    .service-desc {
+      font-weight: 300;
+      line-height: 1.7;
+      max-width: 672px;
+      font-size: clamp(0.85rem, 1.6vw, 1.25rem);
+      color: #0C0C0C;
+      opacity: 0.6;
+    }
+
+    /* ===== PROJECTS SECTION ===== */
+    .projects-section {
+      position: relative;
+      padding: 0 20px;
+      border-radius: 40px 40px 0 0;
+      margin-top: -40px;
+      z-index: 10;
+      background-color: #0C0C0C;
+    }
+
+    .projects-heading-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 80px 0;
+    }
+
+    .projects-heading {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      text-align: center;
+      width: 100%;
+      font-size: clamp(3rem, 12vw, 160px);
+    }
+
+    .project-card-container {
+      height: 85vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      position: sticky;
+      top: 96px;
+    }
+
+    .project-card {
+      position: absolute;
+      width: 100%;
+      max-width: 1760px;
+      border-radius: 40px;
+      border: 2px solid #D7E2EA;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      background-color: #0C0C0C;
+      transform-origin: top center;
+      will-change: transform;
+    }
+
+    .project-card-header {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .project-card-meta {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .project-card-number {
+      color: #D7E2EA;
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.85;
+      font-size: clamp(3rem, 10vw, 140px);
+    }
+
+    .project-card-info {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .project-card-category {
+      color: #D7E2EA;
+      font-weight: 500;
+      text-transform: uppercase;
+      font-size: clamp(1rem, 2.2vw, 2.1rem);
+    }
+
+    .project-card-name {
+      color: #D7E2EA;
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      font-size: clamp(0.9rem, 2vw, 2rem);
+    }
+
+    .live-project-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      border: 2px solid #D7E2EA;
+      padding: 12px 32px;
+      color: #D7E2EA;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 0.875rem;
+      white-space: nowrap;
+      transition: background-color 0.2s;
+      align-self: flex-start;
+    }
+
+    .live-project-btn:hover {
+      background-color: rgba(215, 226, 234, 0.1);
+    }
+
+    .project-card-images {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .project-card-col1 {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .project-card-col1 img {
+      width: 100%;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 0;
+      border: 1px solid rgba(215, 226, 234, 0.14);
+    }
+
+    .project-card-col1 img:first-child {
+      height: clamp(130px, 16vw, 230px);
+    }
+
+    .project-card-col1 img:last-child {
+      height: clamp(160px, 22vw, 340px);
+    }
+
+    .project-card-col2 {
+      width: 100%;
+    }
+
+    .project-card-col2 img {
+      width: 100%;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 0;
+      border: 1px solid rgba(215, 226, 234, 0.14);
+      height: 300px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (min-width: 640px) {
+      .navbar {
+        padding: 24px 24px 0;
+      }
+
+      .navbar a {
+        font-size: 1rem;
+      }
+
+      .hero-title-wrap {
+        margin-top: 16px;
+      }
+
+      .hero-title {
+        font-size: 15vw;
+      }
+
+      .hero-bottom {
+        padding-bottom: 32px;
+      }
+
+      .hero-tagline {
+        max-width: 220px;
+      }
+
+      .hero-portrait-wrap {
+        width: 360px;
+        top: auto;
+        bottom: 0;
+        transform: translateX(-50%);
+      }
+
+      .contact-btn {
+        padding: 14px 40px;
+        font-size: 0.875rem;
+      }
+
+      .marquee-section {
+        padding-top: 128px;
+      }
+
+      .about-section {
+        padding: 80px 32px;
+      }
+
+      .about-decor.top-left {
+        width: 160px;
+        left: 2%;
+      }
+
+      .about-decor.bottom-left {
+        width: 140px;
+        left: 6%;
+      }
+
+      .about-decor.top-right {
+        width: 160px;
+        right: 2%;
+      }
+
+      .about-decor.bottom-right {
+        width: 170px;
+        right: 6%;
+      }
+
+      .about-content {
+        gap: 80px;
+      }
+
+      .about-inner {
+        gap: 56px;
+      }
+
+      .services-section {
+        padding: 96px 32px;
+        border-radius: 50px 50px 0 0;
+      }
+
+      .services-heading {
+        margin-bottom: 80px;
+      }
+
+      .service-item {
+        gap: 32px;
+        padding: 40px 0;
+      }
+
+      .service-info {
+        gap: 16px;
+      }
+
+      .projects-section {
+        padding: 0 32px;
+        border-radius: 50px 50px 0 0;
+        margin-top: -48px;
+      }
+
+      .projects-heading-wrap {
+        padding: 96px 0;
+      }
+
+      .project-card {
+        border-radius: 50px;
+        padding: 24px;
+        gap: 32px;
+      }
+
+      .project-card-header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .project-card-meta {
+        gap: 32px;
+      }
+
+      .project-card-info {
+        gap: 16px;
+      }
+
+      .live-project-btn {
+        padding: 14px 40px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .navbar {
+        padding: 32px 40px 0;
+      }
+
+      .navbar a {
+        font-size: 1.4rem;
+      }
+
+      .hero-inner {
+        padding: 0 40px;
+      }
+
+      .hero-title-wrap {
+        margin-top: -20px;
+      }
+
+      .hero-title {
+        font-size: 16vw;
+      }
+
+      .hero-bottom {
+        padding-bottom: 40px;
+        padding-left: 40px;
+        padding-right: 40px;
+      }
+
+      .hero-tagline {
+        max-width: 260px;
+      }
+
+      .hero-portrait-wrap {
+        width: 440px;
+      }
+
+      .contact-btn {
+        padding: 16px 48px;
+        font-size: 1rem;
+      }
+
+      .marquee-section {
+        padding-top: 160px;
+      }
+
+      .about-section {
+        padding: 80px 40px;
+      }
+
+      .about-decor.top-left {
+        width: 210px;
+        left: 4%;
+      }
+
+      .about-decor.bottom-left {
+        width: 180px;
+        left: 10%;
+      }
+
+      .about-decor.top-right {
+        width: 210px;
+        right: 4%;
+      }
+
+      .about-decor.bottom-right {
+        width: 220px;
+        right: 10%;
+      }
+
+      .about-content {
+        gap: 96px;
+      }
+
+      .about-inner {
+        gap: 64px;
+      }
+
+      .services-section {
+        padding: 128px 40px;
+        border-radius: 60px 60px 0 0;
+      }
+
+      .services-heading {
+        margin-bottom: 112px;
+      }
+
+      .service-item {
+        gap: 40px;
+        padding: 48px 0;
+      }
+
+      .service-info {
+        gap: 20px;
+      }
+
+      .projects-section {
+        padding: 0 40px;
+        border-radius: 60px 60px 0 0;
+        margin-top: -56px;
+      }
+
+      .projects-heading-wrap {
+        padding: 128px 0;
+      }
+
+      .project-card {
+        border-radius: 60px;
+        padding: 32px;
+        gap: 40px;
+      }
+
+      .project-card-container {
+        top: 128px;
+      }
+
+      .project-card-meta {
+        gap: 40px;
+      }
+
+      .project-card-info {
+        gap: 24px;
+      }
+
+      .project-card-images {
+        flex-direction: row;
+        gap: 20px;
+      }
+
+      .project-card-col1 {
+        width: 40%;
+        gap: 20px;
+      }
+
+      .project-card-col2 {
+        width: 60%;
+      }
+
+      .project-card-col2 img {
+        height: 100%;
+      }
+    }
+
+    /* ===== TESTIMONIALS SECTION ===== */
+    #projects {
+      padding-bottom: 220px;
+    }
+
+    .testimonials-section {
+      position: relative;
+      z-index: 20;
+      background-color: #0C0C0C;
+      color: #D7E2EA;
+      padding: 96px 0 112px;
+      border-top: 1px solid rgba(215, 226, 234, 0.08);
+      overflow-x: clip;
+    }
+
+    .testimonials-inner {
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 48px;
+      text-align: center;
+    }
+
+    .testimonials-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 0 20px;
+      max-width: 780px;
+    }
+
+    .testimonials-heading {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+      font-size: clamp(2.4rem, 8.5vw, 112px);
+    }
+
+    .testimonials-description {
+      color: #D7E2EA;
+      opacity: 0.7;
+      font-weight: 300;
+      line-height: 1.65;
+      max-width: 600px;
+      font-size: clamp(0.95rem, 1.8vw, 1.25rem);
+    }
+
+    .testimonials-marquee-wrap {
+      position: relative;
+      display: flex;
+      width: 100%;
+      overflow: hidden;
+      padding: 8px 0;
+    }
+
+    .testimonials-marquee {
+      --gap: 16px;
+      --duration: 40s;
+      display: flex;
+      flex-direction: row;
+      gap: var(--gap);
+      width: max-content;
+      will-change: transform;
+      animation: testimonials-marquee var(--duration) linear infinite;
+    }
+
+    .testimonials-marquee-wrap:hover .testimonials-marquee,
+    .testimonials-marquee-wrap:focus-within .testimonials-marquee {
+      animation-play-state: paused;
+    }
+
+    .testimonials-track {
+      display: flex;
+      flex-shrink: 0;
+      align-items: stretch;
+      gap: var(--gap);
+    }
+
+    .testimonials-fade {
+      pointer-events: none;
+      position: absolute;
+      inset-block: 0;
+      width: 22%;
+      z-index: 2;
+      display: none;
+    }
+
+    .testimonials-fade.left {
+      left: 0;
+      background: linear-gradient(to right, #0C0C0C 10%, transparent 100%);
+    }
+
+    .testimonials-fade.right {
+      right: 0;
+      background: linear-gradient(to left, #0C0C0C 10%, transparent 100%);
+    }
+
+    .testimonial-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      flex-shrink: 0;
+      width: 300px;
+      max-width: 320px;
+      border-radius: 16px;
+      border-top: 1px solid rgba(215, 226, 234, 0.2);
+      border-left: 1px solid rgba(215, 226, 234, 0.06);
+      border-right: 1px solid rgba(215, 226, 234, 0.06);
+      background: linear-gradient(180deg, rgba(215, 226, 234, 0.09) 0%, rgba(215, 226, 234, 0.02) 100%);
+      padding: 20px;
+      text-align: left;
+      transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .testimonial-card:hover {
+      background: linear-gradient(180deg, rgba(215, 226, 234, 0.14) 0%, rgba(215, 226, 234, 0.04) 100%);
+      border-top-color: rgba(215, 226, 234, 0.36);
+      transform: translateY(-2px);
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testimonial-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 9999px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #FFFFFF;
+      border: 1px solid rgba(215, 226, 234, 0.22);
+      overflow: hidden;
+    }
+
+    .testimonial-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .testimonial-author-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+
+    .testimonial-name {
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #FFFFFF;
+    }
+
+    .testimonial-handle {
+      font-size: 0.85rem;
+      font-weight: 300;
+      color: #D7E2EA;
+      opacity: 0.6;
+    }
+
+    .testimonial-text {
+      margin-top: 16px;
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.6;
+      color: #D7E2EA;
+      opacity: 0.82;
+    }
+
+    @keyframes testimonials-marquee {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(calc(-50% - var(--gap) / 2));
+      }
+    }
+
+    @media (min-width: 640px) {
+      .testimonials-section {
+        padding: 120px 0 136px;
+      }
+
+      .testimonials-inner {
+        gap: 64px;
+      }
+
+      .testimonials-fade {
+        display: block;
+      }
+
+      .testimonial-card {
+        width: 320px;
+        padding: 24px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .testimonials-section {
+        padding: 140px 0 160px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .testimonials-marquee {
+        animation: none;
+      }
+
+      .testimonials-marquee-wrap {
+        overflow-x: auto;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-title {
+        font-size: 16.5vw;
+      }
+
+      .hero-portrait-wrap {
+        width: 520px;
+      }
+    }
+
+    /* ===== CINEMATIC MOTION FOOTER ===== */
+    .main-shell {
+      position: relative;
+      z-index: 25;
+      background-color: #0C0C0C;
+      overflow-x: clip;
+      border-bottom: 1px solid rgba(215, 226, 234, 0.12);
+      border-radius: 0 0 36px 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .footer-curtain {
+      position: relative;
+      z-index: 1;
+      height: 100vh;
+      min-height: 620px;
+      width: 100%;
+      clip-path: polygon(0% 0, 100% 0%, 100% 100%, 0 100%);
+    }
+
+    .cinematic-footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100vh;
+      min-height: 620px;
+      width: 100%;
+      overflow: hidden;
+      background-color: #070709;
+      color: #D7E2EA;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .footer-aurora {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      height: 62vh;
+      width: 82vw;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 50%,
+          rgba(182, 0, 168, 0.22) 0%,
+          rgba(118, 33, 176, 0.18) 38%,
+          rgba(190, 76, 0, 0.12) 60%,
+          transparent 75%);
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+      animation: footer-breathe 8s ease-in-out infinite alternate;
+    }
+
+    .footer-bg-grid {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-size: 60px 60px;
+      background-image:
+        linear-gradient(to right, rgba(215, 226, 234, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(215, 226, 234, 0.04) 1px, transparent 1px);
+      mask-image: linear-gradient(to bottom, transparent, black 28%, black 72%, transparent);
+      -webkit-mask-image: linear-gradient(to bottom, transparent, black 28%, black 72%, transparent);
+    }
+
+    .footer-giant-bg-text {
+      position: absolute;
+      bottom: -4vh;
+      left: 50%;
+      transform: translateX(-50%) translateY(10vh) scale(0.84);
+      font-size: 27vw;
+      line-height: 0.78;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(215, 226, 234, 0.08);
+      background: linear-gradient(180deg, rgba(215, 226, 234, 0.12) 0%, transparent 65%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    .footer-ribbon {
+      position: absolute;
+      top: 44px;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      border-top: 1px solid rgba(215, 226, 234, 0.12);
+      border-bottom: 1px solid rgba(215, 226, 234, 0.12);
+      background-color: rgba(12, 12, 12, 0.65);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 14px 0;
+      z-index: 10;
+      transform: rotate(-2deg) scale(1.1);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .footer-marquee-track {
+      display: flex;
+      width: max-content;
+      font-size: clamp(0.68rem, 1vw, 0.85rem);
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(215, 226, 234, 0.7);
+      animation: footer-scroll-marquee 40s linear infinite;
+    }
+
+    .footer-marquee-item {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding: 0 20px;
+      white-space: nowrap;
+    }
+
+    .footer-star-a {
+      color: rgba(182, 0, 168, 0.85);
+    }
+
+    .footer-star-b {
+      color: rgba(235, 118, 40, 0.85);
+    }
+
+    .footer-center {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 88px 24px 16px;
+      width: 100%;
+      max-width: 1024px;
+      margin: 0 auto;
+    }
+
+    .footer-heading {
+      font-size: clamp(2.8rem, 8.5vw, 6.4rem);
+      font-weight: 900;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      text-align: center;
+      margin-bottom: 40px;
+      background: linear-gradient(180deg, #FFFFFF 0%, rgba(215, 226, 234, 0.45) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 0 24px rgba(215, 226, 234, 0.14));
+      will-change: transform, opacity;
+    }
+
+    .footer-links-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      width: 100%;
+      will-change: transform, opacity;
+    }
+
+    .footer-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .footer-nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      margin-top: 4px;
+    }
+
+    .footer-glass-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border-radius: 9999px;
+      color: #D7E2EA;
+      background: linear-gradient(145deg, rgba(215, 226, 234, 0.08) 0%, rgba(215, 226, 234, 0.02) 100%);
+      box-shadow:
+        0 10px 30px -10px rgba(0, 0, 0, 0.65),
+        inset 0 1px 1px rgba(255, 255, 255, 0.14),
+        inset 0 -1px 2px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(215, 226, 234, 0.14);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      cursor: pointer;
+      transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
+    }
+
+    .footer-glass-pill:hover {
+      background: linear-gradient(145deg, rgba(215, 226, 234, 0.15) 0%, rgba(215, 226, 234, 0.05) 100%);
+      border-color: rgba(215, 226, 234, 0.32);
+      box-shadow:
+        0 20px 40px -10px rgba(0, 0, 0, 0.78),
+        inset 0 1px 1px rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+    }
+
+    .footer-primary-pill {
+      padding: 18px 36px;
+      font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: #FFFFFF;
+    }
+
+    .footer-primary-pill svg {
+      width: 22px;
+      height: 22px;
+      color: rgba(215, 226, 234, 0.75);
+      transition: color 0.25s ease;
+    }
+
+    .footer-primary-pill:hover svg {
+      color: #FFFFFF;
+    }
+
+    .footer-secondary-pill {
+      padding: 11px 24px;
+      font-size: clamp(0.78rem, 1.05vw, 0.9rem);
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: rgba(215, 226, 234, 0.72);
+    }
+
+    .footer-bottom {
+      position: relative;
+      z-index: 20;
+      width: 100%;
+      padding: 0 24px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .footer-copy {
+      color: rgba(215, 226, 234, 0.52);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      order: 2;
+      text-align: center;
+    }
+
+    .footer-badge {
+      padding: 11px 22px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(215, 226, 234, 0.65);
+      cursor: default;
+      order: 1;
+      gap: 8px;
+    }
+
+    .footer-badge strong {
+      color: #FFFFFF;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .footer-heart {
+      display: inline-block;
+      color: #EF4444;
+      font-size: 0.95rem;
+      animation: footer-heartbeat 2s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+    }
+
+    .footer-top-btn {
+      width: 48px;
+      height: 48px;
+      padding: 0;
+      order: 3;
+      color: rgba(215, 226, 234, 0.72);
+    }
+
+    .footer-top-btn svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .footer-top-btn:hover svg {
+      transform: translateY(-4px);
+    }
+
+    .magnetic-pill {
+      will-change: transform;
+    }
+
+    @keyframes footer-breathe {
+      0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.65;
+      }
+
+      100% {
+        transform: translate(-50%, -50%) scale(1.12);
+        opacity: 1;
+      }
+    }
+
+    @keyframes footer-scroll-marquee {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes footer-heartbeat {
+      0%,
+      100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.5));
+      }
+
+      15%,
+      45% {
+        transform: scale(1.22);
+        filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.85));
+      }
+
+      30% {
+        transform: scale(1);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        padding: 0 48px 34px;
+      }
+
+      .footer-copy {
+        order: 1;
+        justify-self: start;
+        text-align: left;
+        font-size: 0.75rem;
+      }
+
+      .footer-badge {
+        order: 2;
+        justify-self: center;
+      }
+
+      .footer-top-btn {
+        justify-self: end;
+      }
+
+      .footer-nav-row {
+        gap: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .footer-aurora,
+      .footer-marquee-track,
+      .footer-heart {
+        animation: none;
+      }
+
+      .footer-giant-bg-text {
+        transform: translateX(-50%) translateY(0) scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="main-shell">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="fade-in" style="--fade-y: -20px;" data-delay="0">
+          <nav class="navbar">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="hero-title-wrap fade-in" style="--fade-y: 40px;" data-delay="150">
+          <h1 class="hero-title hero-heading">Hi, I'm Sumit</h1>
+        </div>
+
+        <div style="flex: 1;"></div>
+
+        <div class="hero-bottom">
+          <div class="fade-in" style="--fade-y: 20px;" data-delay="350">
+            <p class="hero-tagline">Web, app &amp; <br> digital marketing solutions built to grow your brand</p>
+          </div>
+          <div class="fade-in" style="--fade-y: 20px;" data-delay="500">
+            <a href="#contact" class="contact-btn">Contact Me</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-portrait-wrap" id="magnetWrap">
+        <div class="hero-portrait-inner fade-in" id="magnetInner" style="--fade-y: 30px;" data-delay="600">
+          <img src="sumit-3d.png" alt="Sumit — Website Design, App Development and Digital Marketing Expert" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE SECTION ===== -->
+    <section class="marquee-section" id="marqueeSection">
+      <div class="marquee-rows">
+        <div style="overflow: hidden; width: 100%;">
+          <div class="marquee-row" id="marqueeRow1" style="transform: translateX(-200px);"></div>
+        </div>
+        <div style="overflow: hidden; width: 100%;">
+          <div class="marquee-row" id="marqueeRow2" style="transform: translateX(200px);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section" id="about">
+      <div class="about-decor top-left fade-in" style="--fade-x: -80px; --fade-y: 0px;" data-delay="100">
+        <img
+          src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png"
+          alt="Moon icon" />
+      </div>
+      <div class="about-decor bottom-left fade-in" style="--fade-x: -80px; --fade-y: 0px;" data-delay="250">
+        <img
+          src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png"
+          alt="3D object" />
+      </div>
+      <div class="about-decor top-right fade-in" style="--fade-x: 80px; --fade-y: 0px;" data-delay="150">
+        <img
+          src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png"
+          alt="Lego icon" />
+      </div>
+      <div class="about-decor bottom-right fade-in" style="--fade-x: 80px; --fade-y: 0px;" data-delay="300">
+        <img
+          src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png"
+          alt="3D group" />
+      </div>
+
+      <div class="about-content">
+        <div class="about-inner">
+          <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+            <h2 class="about-heading hero-heading">About me</h2>
+          </div>
+          <p class="about-text" id="animatedText"></p>
+        </div>
+        <div class="fade-in" style="--fade-y: 20px;" data-delay="300">
+          <a href="#contact" class="contact-btn">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services-section" id="services">
+      <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+        <h2 class="services-heading">Services</h2>
+      </div>
+      <div class="services-list" id="servicesList"></div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects-section" id="projects">
+      <div class="projects-heading-wrap">
+        <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+          <h2 class="projects-heading hero-heading">Projects</h2>
+        </div>
+      </div>
+      <div id="projectCards"></div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-inner">
+        <div class="testimonials-header fade-in" style="--fade-y: 40px;" data-delay="0">
+          <h2 class="testimonials-heading hero-heading">Testimonials</h2>
+          <p class="testimonials-description">
+            Trusted by growing businesses for website design, web &amp; mobile app development, Google &amp; Facebook
+            Ads, YouTube channel management, SEO content writing, and product catalogue design.
+          </p>
+        </div>
+
+        <div class="testimonials-marquee-wrap" aria-label="Client testimonials">
+          <div class="testimonials-marquee" id="testimonialsMarquee"></div>
+          <div class="testimonials-fade left" aria-hidden="true"></div>
+          <div class="testimonials-fade right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CINEMATIC MOTION FOOTER ===== -->
+  <div class="footer-curtain" id="contact">
+    <footer class="cinematic-footer">
+      <div class="footer-aurora" aria-hidden="true"></div>
+      <div class="footer-bg-grid" aria-hidden="true"></div>
+
+      <div class="footer-giant-bg-text" id="footerGiantText" aria-hidden="true">SUMIT</div>
+
+      <!-- Diagonal Services Marquee -->
+      <div class="footer-ribbon" aria-hidden="true">
+        <div class="footer-marquee-track">
+          <div class="footer-marquee-item">
+            <span>Website Design</span><span class="footer-star-a">&#10022;</span>
+            <span>Web Applications</span><span class="footer-star-b">&#10022;</span>
+            <span>Mobile Apps</span><span class="footer-star-a">&#10022;</span>
+            <span>Google &amp; Facebook Ads</span><span class="footer-star-b">&#10022;</span>
+            <span>YouTube Management</span><span class="footer-star-a">&#10022;</span>
+            <span>SEO Content Writing</span><span class="footer-star-b">&#10022;</span>
+            <span>Product Catalogues</span><span class="footer-star-a">&#10022;</span>
+          </div>
+          <div class="footer-marquee-item">
+            <span>Website Design</span><span class="footer-star-a">&#10022;</span>
+            <span>Web Applications</span><span class="footer-star-b">&#10022;</span>
+            <span>Mobile Apps</span><span class="footer-star-a">&#10022;</span>
+            <span>Google &amp; Facebook Ads</span><span class="footer-star-b">&#10022;</span>
+            <span>YouTube Management</span><span class="footer-star-a">&#10022;</span>
+            <span>SEO Content Writing</span><span class="footer-star-b">&#10022;</span>
+            <span>Product Catalogues</span><span class="footer-star-a">&#10022;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center Content -->
+      <div class="footer-center">
+        <h2 class="footer-heading" id="footerHeading">Ready to grow?</h2>
+
+        <div class="footer-links-wrap" id="footerLinks">
+          <!-- Primary Contact CTAs -->
+          <div class="footer-cta-row">
+            <a href="tel:+919832017554" class="footer-glass-pill footer-primary-pill magnetic-pill"
+              aria-label="Call Sumit at +91 98320 17554">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              +91 98320 17554
+            </a>
+            <a href="https://wa.me/919832017554?text=Hi%20Sumit%2C%20I%20would%20like%20to%20discuss%20a%20project."
+              target="_blank" rel="noopener noreferrer" class="footer-glass-pill footer-primary-pill magnetic-pill"
+              aria-label="Message Sumit on WhatsApp at +91 98320 17554">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                </path>
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+
+          <!-- Secondary Section Links -->
+          <div class="footer-nav-row">
+            <a href="#about" class="footer-glass-pill footer-secondary-pill magnetic-pill">About</a>
+            <a href="#services" class="footer-glass-pill footer-secondary-pill magnetic-pill">Services</a>
+            <a href="#projects" class="footer-glass-pill footer-secondary-pill magnetic-pill">Projects</a>
+            <a href="#testimonials" class="footer-glass-pill footer-secondary-pill magnetic-pill">Testimonials</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Credits Bar -->
+      <div class="footer-bottom">
+        <div class="footer-copy">&copy; 2026 Sumit. All rights reserved.</div>
+
+        <div class="footer-glass-pill footer-badge">
+          <span>Crafted with</span>
+          <span class="footer-heart" aria-hidden="true">&#10084;</span>
+          <span>by</span>
+          <strong>Sumit</strong>
+        </div>
+
+        <button type="button" class="footer-glass-pill footer-top-btn magnetic-pill" id="backToTopBtn"
+          aria-label="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // ===== DATA =====
+    const MARQUEE_IMAGES = [
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/248bfc5d-56db-4239-9b8b-55d078c89c70.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/42da50f7-535b-49bc-a72a-0138b2f15755.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/7ada20e6-bbc6-453e-b6a4-680482f45f83.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/3bf83841-dc08-4ce8-8854-b34e6bbe7dd9.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/f5d2e3bf-2320-43f8-94ec-8b451f0537d8.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/2a92fa81-1507-4698-b82e-641a8e1ebd54.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/12228a3b-6b4d-4054-87b2-0b7b2e21a464.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/55e16004-e636-4340-8194-9719ea9f0033.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/1185e3d2-9101-42b5-bee0-54c53c1e2c66.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/7e8cae29-2041-43ae-ae70-4aa1ca292eba.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/18674b94-060b-4a3b-9fd4-5d25a0951ace.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/ef3346bf-f2a4-4657-8941-0b7dbf781c0e.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/f43de64a-7d88-4b0b-b9cb-d93ae4378f7d.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/02e9b7cc-3194-4206-b4d5-6280cce7170f.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/8dd2ab4a-166c-4c64-a6c4-57ef2c9618e3.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/0fcce704-0219-4d80-876f-fe1effbef7b5.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/78f09194-6f98-4b51-8bf2-555b3d613e5a.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/ec416072-5508-4057-81b3-db72b42c510c.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/c95010ee-ded7-45ac-82ca-b76f4e742dd7.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/c77626df-fc94-46d4-a032-069923d39ef0.webp',
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/5f31a038-b188-4d05-81e9-1427fc36609b.webp',
+    ];
+
+    const SERVICES = [
+      { number: '01', name: 'Website Design & Development', description: 'Responsive, fast-loading, and SEO-friendly websites crafted to boost search rankings, improve user experience, and convert visitors into customers.' },
+      { number: '02', name: 'Web Application Development', description: 'Custom, scalable web applications and SaaS platforms engineered for smooth performance, secure workflows, and seamless business automation.' },
+      { number: '03', name: 'Mobile Application Development', description: 'Intuitive Android and iOS mobile apps built with modern UI/UX design to engage users, streamline services, and accelerate business growth.' },
+      { number: '04', name: 'Digital Marketing (Google & Facebook Ads)', description: 'ROI-focused Google Ads, Facebook & Instagram campaigns, and PPC management tailored to lower ad spend, increase reach, and generate qualified leads.' },
+      { number: '05', name: 'YouTube Channel Management', description: 'End-to-end YouTube growth strategies including video SEO, keyword-rich titles, high-CTR thumbnails, consistent scheduling, and channel analytics.' },
+      { number: '06', name: 'SEO Content Writing', description: 'Compelling, search-engine-optimized blog posts, website copy, ad scripts, and product descriptions designed to rank higher on Google and drive organic traffic.' },
+      { number: '07', name: 'Product Catalogue Design', description: 'Polished, print-ready and interactive digital product catalogues, brochures, and lookbooks that showcase your offerings clearly and boost sales.' },
+      { number: '08', name: 'Branding & Creative Solutions', description: 'Complete visual identities, logos, social media creatives, and marketing collateral built to keep your brand consistent across every digital platform.' },
+    ];
+
+    const PROJECTS = [
+      {
+        number: '01',
+        category: 'School Website Design',
+        name: 'Enlighten Pramartis Academy',
+        href: 'https://sumitg9.github.io/epa-school/',
+        images: {
+          col1: [
+            'assets/projects/epa-school-preview1.webp',
+            'assets/projects/epa-school-preview2.webp',
+          ],
+          col2: 'assets/projects/epa-school-main.webp',
+        },
+      },
+      {
+        number: '02',
+        category: 'Home Services Website',
+        name: 'LocalMistry',
+        href: 'https://localmistry.in/',
+        images: {
+          col1: [
+            'assets/projects/localmistry-preview1.webp',
+            'assets/projects/localmistry-preview2.webp',
+          ],
+          col2: 'assets/projects/localmistry-main.webp',
+        },
+      },
+      {
+        number: '03',
+        category: 'Construction Website',
+        name: 'Mistry Club',
+        href: 'https://mistryclub.com/',
+        images: {
+          col1: [
+            'assets/projects/mistryclub-preview1.webp',
+            'assets/projects/mistryclub-preview2.webp',
+          ],
+          col2: 'assets/projects/mistryclub-main.webp',
+        },
+      },
+      {
+        number: '04',
+        category: 'Astrology & Consultation Website',
+        name: 'Astral World \u2014 Priyanka Dey',
+        href: 'https://www.astralworld.in/',
+        images: {
+          col1: [
+            'assets/projects/astralworld-preview1.webp',
+            'assets/projects/astralworld-preview2.webp',
+          ],
+          col2: 'assets/projects/astralworld-main.webp',
+        },
+      },
+      {
+        number: '05',
+        category: 'Pre-School Website Design',
+        name: 'Happy Kids Pre-School',
+        href: 'https://sumitg9.github.io/happy-kids/',
+        images: {
+          col1: [
+            'assets/projects/happy-kids-preview1.webp',
+            'assets/projects/happy-kids-preview2.webp',
+          ],
+          col2: 'assets/projects/happy-kids-main.webp',
+        },
+      },
+      {
+        number: '06',
+        category: 'Bakery & Custom Order Website',
+        name: 'Best Wishes Bakers Cafe',
+        href: 'https://sumitg9.github.io/best-wishes-bakers/',
+        images: {
+          col1: [
+            'assets/projects/best-wishes-bakers-preview1.webp',
+            'assets/projects/best-wishes-bakers-preview2.webp',
+          ],
+          col2: 'assets/projects/best-wishes-bakers-main.webp',
+        },
+      },
+    ];
+
+    const ABOUT_TEXT = "I help businesses grow online with custom website design, web and mobile app development, Google & Facebook Ads, YouTube channel management, SEO content writing, and product catalogue design. From strategy to launch, let\u2019s build digital solutions that turn visitors into loyal customers.";
+
+    // ===== RENDER MARQUEE =====
+    const row1Images = MARQUEE_IMAGES.slice(0, 11);
+    const row2Images = MARQUEE_IMAGES.slice(11);
+    const row1El = document.getElementById('marqueeRow1');
+    const row2El = document.getElementById('marqueeRow2');
+
+    function createMarqueeTiles(images, container) {
+      const tripled = [...images, ...images, ...images];
+      tripled.forEach(src => {
+        const div = document.createElement('div');
+        div.className = 'marquee-tile';
+        div.innerHTML = `<img src="${src}" alt="" loading="lazy" />`;
+        container.appendChild(div);
+      });
+    }
+    createMarqueeTiles(row1Images, row1El);
+    createMarqueeTiles(row2Images, row2El);
+
+    // ===== RENDER ANIMATED TEXT =====
+    const textContainer = document.getElementById('animatedText');
+    ABOUT_TEXT.split('').forEach((char, i) => {
+      const span = document.createElement('span');
+      span.className = 'char';
+      span.dataset.index = i;
+      const placeholder = document.createElement('span');
+      placeholder.className = 'char-placeholder';
+      placeholder.textContent = char === ' ' ? '\u00A0' : char;
+      const visible = document.createElement('span');
+      visible.className = 'char-visible';
+      visible.textContent = char === ' ' ? '\u00A0' : char;
+      span.appendChild(placeholder);
+      span.appendChild(visible);
+      textContainer.appendChild(span);
+    });
+
+    // ===== RENDER SERVICES =====
+    const servicesList = document.getElementById('servicesList');
+    SERVICES.forEach((service, i) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'service-item-wrap fade-in';
+      wrap.style.setProperty('--fade-y', '30px');
+      wrap.dataset.delay = String(i * 100);
+      let html = '';
+      if (i > 0) html += '<div class="service-divider"></div>';
+      html += `
+        <div class="service-item">
+          <span class="service-number">${service.number}</span>
+          <div class="service-info">
+            <h3 class="service-name">${service.name}</h3>
+            <p class="service-desc">${service.description}</p>
+          </div>
+        </div>
+      `;
+      wrap.innerHTML = html;
+      servicesList.appendChild(wrap);
+    });
+
+    // ===== RENDER PROJECT CARDS =====
+    const projectCardsContainer = document.getElementById('projectCards');
+    PROJECTS.forEach((project, index) => {
+      const container = document.createElement('div');
+      container.className = 'project-card-container';
+      container.innerHTML = `
+        <div class="project-card" style="top: ${index * 18}px;" data-project-index="${index}">
+          <div class="project-card-header">
+            <div class="project-card-meta">
+              <span class="project-card-number">${project.number}</span>
+              <div class="project-card-info">
+                <span class="project-card-category">${project.category}</span>
+                <span class="project-card-name">${project.name}</span>
+              </div>
+            </div>
+            <a href="${project.href}" class="live-project-btn" target="_blank" rel="noopener noreferrer">Live Project</a>
+          </div>
+          <div class="project-card-images">
+            <div class="project-card-col1">
+              <img src="${project.images.col1[0]}" alt="${project.name} — ${project.category} preview 1" loading="lazy" />
+              <img src="${project.images.col1[1]}" alt="${project.name} — ${project.category} preview 2" loading="lazy" />
+            </div>
+            <div class="project-card-col2">
+              <img src="${project.images.col2}" alt="${project.name} — ${project.category} homepage screenshot" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      `;
+      projectCardsContainer.appendChild(container);
+    });
+
+    // ===== TESTIMONIALS DATA & RENDER =====
+    // Replace sample entries below with verified client quotes (add `avatar: "path/to/photo.jpg"` to use a photo instead of initials).
+    const TESTIMONIALS = [
+      {
+        author: { name: 'Rohan Mehta', handle: 'Founder · Local Retail Brand', initials: 'RM', bg: 'linear-gradient(135deg, #7621B0, #B600A8)' },
+        text: 'Our new SEO-friendly website loads fast, looks sharp on mobile, and doubled our monthly customer inquiries within weeks of launching.',
+      },
+      {
+        author: { name: 'Ananya Sharma', handle: 'Director · Pre-School & Education', initials: 'AS', bg: 'linear-gradient(135deg, #0E7490, #2563EB)' },
+        text: 'From clean website design to parent-friendly admission forms and Google Ads, the entire launch was smooth, timely, and well structured.',
+      },
+      {
+        author: { name: 'Vikram Singh', handle: 'Operations · Home Services Startup', initials: 'VS', bg: 'linear-gradient(135deg, #BE4C00, #B45309)' },
+        text: 'The custom web application streamlined our service bookings and follow-ups, cutting manual coordination time significantly.',
+      },
+      {
+        author: { name: 'Priya Verma', handle: 'Creator · YouTube & Digital Brand', initials: 'PV', bg: 'linear-gradient(135deg, #9333EA, #EC4899)' },
+        text: 'Consistent YouTube channel management, keyword-rich titles, and better thumbnails helped our videos reach the right audience every week.',
+      },
+      {
+        author: { name: 'Arjun Patel', handle: 'Marketing Lead · D2C Business', initials: 'AP', bg: 'linear-gradient(135deg, #0F766E, #059669)' },
+        text: 'Targeted Facebook and Google Ads campaigns combined with conversion-focused copywriting brought down our cost per lead right away.',
+      },
+      {
+        author: { name: 'Neha Das', handle: 'Owner · Wholesale & Product Brand', initials: 'ND', bg: 'linear-gradient(135deg, #4338CA, #6D28D9)' },
+        text: 'The digital product catalogue design made our collections look premium and far easier to share with customers over WhatsApp and email.',
+      },
+    ];
+
+    function buildTestimonialCard(item) {
+      const tag = item.href ? 'a' : 'article';
+      const el = document.createElement(tag);
+      el.className = 'testimonial-card';
+      if (item.href) {
+        el.href = item.href;
+        el.target = '_blank';
+        el.rel = 'noopener noreferrer';
+      }
+      const avatarContent = item.author.avatar
+        ? `<img src="${item.author.avatar}" alt="${item.author.name}" loading="lazy" />`
+        : item.author.initials;
+      el.innerHTML = `
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background: ${item.author.bg || '#2A2A2A'};" aria-hidden="${item.author.avatar ? 'false' : 'true'}">${avatarContent}</div>
+          <div class="testimonial-author-meta">
+            <h3 class="testimonial-name">${item.author.name}</h3>
+            <p class="testimonial-handle">${item.author.handle}</p>
+          </div>
+        </div>
+        <p class="testimonial-text">${item.text}</p>
+      `;
+      return el;
+    }
+
+    const testimonialsMarquee = document.getElementById('testimonialsMarquee');
+    if (testimonialsMarquee) {
+      // Two identical tracks for a mathematically seamless infinite marquee loop
+      for (let trackIndex = 0; trackIndex < 2; trackIndex++) {
+        const track = document.createElement('div');
+        track.className = 'testimonials-track';
+        if (trackIndex === 1) track.setAttribute('aria-hidden', 'true');
+        TESTIMONIALS.forEach(item => track.appendChild(buildTestimonialCard(item)));
+        testimonialsMarquee.appendChild(track);
+      }
+    }
+
+    // ===== FADE-IN OBSERVER =====
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const delay = parseInt(entry.target.dataset.delay || '0', 10);
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, delay);
+          fadeObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '50px', threshold: 0 });
+
+    document.querySelectorAll('.fade-in').forEach(el => fadeObserver.observe(el));
+
+    // ===== MARQUEE SCROLL =====
+    const marqueeSection = document.getElementById('marqueeSection');
+    function handleMarqueeScroll() {
+      if (!marqueeSection) return;
+      const rect = marqueeSection.getBoundingClientRect();
+      const sectionTop = window.scrollY + rect.top;
+      const scrolled = window.scrollY - sectionTop + window.innerHeight;
+      const offset = scrolled * 0.3;
+      row1El.style.transform = `translateX(${offset - 200}px)`;
+      row2El.style.transform = `translateX(${-(offset - 200)}px)`;
+    }
+
+    // ===== ANIMATED TEXT SCROLL =====
+    function handleTextScroll() {
+      const rect = textContainer.getBoundingClientRect();
+      const viewH = window.innerHeight;
+      const start = viewH * 0.8;
+      const end = viewH * 0.2;
+      const totalHeight = rect.height + (start - end);
+      const scrolled = start - rect.top;
+      const progress = Math.max(0, Math.min(1, scrolled / totalHeight));
+
+      const chars = textContainer.querySelectorAll('.char-visible');
+      const total = chars.length;
+      chars.forEach((charEl, i) => {
+        const charProgress = i / total;
+        const charStart = Math.max(0, charProgress - 0.1);
+        const charEnd = Math.min(1, charProgress + 0.05);
+        let opacity;
+        if (progress <= charStart) opacity = 0.2;
+        else if (progress >= charEnd) opacity = 1;
+        else opacity = 0.2 + (0.8 * (progress - charStart) / (charEnd - charStart));
+        charEl.style.opacity = opacity;
+      });
+    }
+
+    // ===== PROJECT CARDS SCALE =====
+    const projectsSection = document.getElementById('projects');
+    function handleProjectScale() {
+      if (!projectsSection) return;
+      const rect = projectsSection.getBoundingClientRect();
+      const sectionHeight = projectsSection.scrollHeight;
+      const scrolled = -rect.top;
+      const progress = Math.max(0, Math.min(1, scrolled / (sectionHeight - window.innerHeight)));
+
+      const totalCards = PROJECTS.length;
+      document.querySelectorAll('.project-card').forEach(card => {
+        const index = parseInt(card.dataset.projectIndex, 10);
+        const rangeStart = index / totalCards;
+        const targetScale = 1 - (totalCards - 1 - index) * 0.03;
+        let scale;
+        if (progress <= rangeStart) scale = 1;
+        else scale = 1 - (1 - targetScale) * ((progress - rangeStart) / (1 - rangeStart));
+        scale = Math.max(targetScale, Math.min(1, scale));
+        card.style.transform = `scale(${scale})`;
+      });
+    }
+
+    // ===== MAGNET EFFECT =====
+    const magnetWrap = document.getElementById('magnetWrap');
+    const magnetInner = document.getElementById('magnetInner');
+    const MAGNET_PADDING = 150;
+    const MAGNET_STRENGTH = 3;
+
+    function handleMouseMove(e) {
+      if (!magnetWrap) return;
+      const rect = magnetWrap.getBoundingClientRect();
+      const centerX = rect.left + rect.width / 2;
+      const centerY = rect.top + rect.height / 2;
+      const distX = Math.abs(centerX - e.clientX);
+      const distY = Math.abs(centerY - e.clientY);
+
+      if (distX < rect.width / 2 + MAGNET_PADDING && distY < rect.height / 2 + MAGNET_PADDING) {
+        magnetInner.style.transition = 'transform 0.3s ease-out';
+        const x = (e.clientX - centerX) / MAGNET_STRENGTH;
+        const y = (e.clientY - centerY) / MAGNET_STRENGTH;
+        magnetInner.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      } else {
+        magnetInner.style.transition = 'transform 0.6s ease-in-out';
+        magnetInner.style.transform = 'translate3d(0, 0, 0)';
+      }
+    }
+
+    // ===== FOOTER PARALLAX REVEAL & MAGNETIC PILLS =====
+    const footerCurtain = document.getElementById('contact');
+    const footerGiantText = document.getElementById('footerGiantText');
+    const footerHeading = document.getElementById('footerHeading');
+    const footerLinks = document.getElementById('footerLinks');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function handleFooterReveal() {
+      if (!footerCurtain || prefersReducedMotion) return;
+      const rect = footerCurtain.getBoundingClientRect();
+      const viewH = window.innerHeight;
+      // 0 when curtain top enters viewport bottom, 1 when footer fills viewport
+      const progress = Math.max(0, Math.min(1, (viewH - rect.top) / viewH));
+
+      if (footerGiantText) {
+        const yVh = (1 - progress) * 10;
+        const scale = 0.84 + 0.16 * progress;
+        footerGiantText.style.transform = `translateX(-50%) translateY(${yVh}vh) scale(${scale})`;
+        footerGiantText.style.opacity = String(progress);
+      }
+
+      const contentProgress = Math.max(0, Math.min(1, (progress - 0.15) / 0.85));
+      if (footerHeading) {
+        footerHeading.style.transform = `translateY(${(1 - contentProgress) * 44}px)`;
+        footerHeading.style.opacity = String(contentProgress);
+      }
+
+      const linksProgress = Math.max(0, Math.min(1, (progress - 0.28) / 0.72));
+      if (footerLinks) {
+        footerLinks.style.transform = `translateY(${(1 - linksProgress) * 40}px)`;
+        footerLinks.style.opacity = String(linksProgress);
+      }
+    }
+
+    if (!prefersReducedMotion) {
+      document.querySelectorAll('.magnetic-pill').forEach(el => {
+        el.addEventListener('mousemove', (e) => {
+          const rect = el.getBoundingClientRect();
+          const x = e.clientX - rect.left - rect.width / 2;
+          const y = e.clientY - rect.top - rect.height / 2;
+          el.style.transition = 'transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease';
+          el.style.transform = `perspective(600px) translate3d(${x * 0.3}px, ${y * 0.3}px, 0) rotateX(${-y * 0.12}deg) rotateY(${x * 0.12}deg) scale(1.05)`;
+        });
+        el.addEventListener('mouseleave', () => {
+          el.style.transition = 'transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease';
+          el.style.transform = 'perspective(600px) translate3d(0, 0, 0) rotateX(0deg) rotateY(0deg) scale(1)';
+        });
+      });
+    }
+
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    if (backToTopBtn) {
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // ===== EVENT LISTENERS =====
+    window.addEventListener('scroll', () => {
+      handleMarqueeScroll();
+      handleTextScroll();
+      handleProjectScale();
+      handleFooterReveal();
+    }, { passive: true });
+
+    window.addEventListener('mousemove', handleMouseMove);
+
+    // Initial calls
+    handleMarqueeScroll();
+    handleTextScroll();
+    handleProjectScale();
+    handleFooterReveal();
+  </script>
+</body>
+
+</html>
